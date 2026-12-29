@@ -1,15 +1,21 @@
 ### Sunghan Park
 
-Engineering at the University of Cambridge (Trinity College, from 2027). I build tools for crypto markets.
+Incoming Engineering undergraduate at Trinity College, Cambridge (from Oct 2027). I build AI agent systems and full-stack software, and I've shipped blockchain apps along the way.
 
-**Portfolio:** [sunghanpark.vercel.app](https://sunghanpark.vercel.app) · **Résumé:** [PDF](https://sunghanpark.vercel.app/resume/sunghan-park-resume.pdf) · **LinkedIn:** [sunghanpark](https://www.linkedin.com/in/sunghanpark/)
+[LinkedIn](https://www.linkedin.com/in/sunghanpark/)
+
+#### Featured
 
 | Project | What it does | Live |
 |---|---|---|
-| [**arbline**](https://github.com/hpark236/xvenue-arb) | Tennis and golf arbitrage scanner across Polymarket, Kalshi and Pinnacle | [xvenue-arb.vercel.app](https://xvenue-arb.vercel.app) |
-| [**vitals**](https://github.com/hpark236/token-risk) | Memecoin risk checker for Solana and EVM tokens | [token-risk.vercel.app](https://token-risk.vercel.app) |
-| [**curve-lab**](https://github.com/hpark236/secp256k1-js) | secp256k1, Keccak-256, ECDSA, Schnorr and Shamir secret sharing in plain JavaScript | [secp256k1-js.vercel.app](https://secp256k1-js.vercel.app) |
-| [**amm-lab**](https://github.com/hpark236/cpamm-mev) | Uniswap V2 style pool in Solidity, with a price impact / MEV / impermanent loss calculator | [cpamm-mev.vercel.app](https://cpamm-mev.vercel.app) |
-| [**roundtable-plugin**](https://github.com/hpark236/roundtable-plugin) | Multi-agent AI investment review plugin for Claude Code | |
+| [**Tally**](https://github.com/hpark236/tally) | Escrow and reliability scoring for business deals on Cardano, with AI agents that draft contracts and dispute rulings from code-computed numbers. TOKEN2049 Origins hackathon, team lead. | [tally-origins.vercel.app](https://tally-origins.vercel.app) |
+| [**Consensus Engine**](https://github.com/hpark236/consensus-engine) | Forecasting engine where a population of LLM agents trades simulated credits through an LMSR market, scored against Polymarket and Kalshi. | [consensus-engine-rose.vercel.app](https://consensus-engine-rose.vercel.app) |
 
-Python · TypeScript · Solidity · Hardhat · ECDSA/Schnorr · AMMs & MEV · prediction markets · MediaPipe
+#### Also
+
+| Project | What it does | Live |
+|---|---|---|
+| [**roundtable-plugin**](https://github.com/hpark236/roundtable-plugin) | Claude Code plugin: five AI advisors cross-examine a stock or portfolio decision with live market data, then a chair agent writes the verdict. | |
+| [**portfolio-stress**](https://github.com/hpark236/portfolio-stress) | Portfolio backtests and stress tests across historical shocks and bull and bear markets. | [portfolio-stress.vercel.app](https://portfolio-stress.vercel.app) |
+
+Python · TypeScript · React · LLM agents and tool calling · Claude Code skills and MCP · Cardano · Chainlink CRE · SQL
