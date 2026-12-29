@@ -16,6 +16,7 @@ Incoming Engineering undergraduate at Trinity College, Cambridge (from Oct 2027)
 | Project | What it does | Live |
 |---|---|---|
 | [**roundtable-plugin**](https://github.com/hpark236/roundtable-plugin) | Claude Code plugin: five AI advisors cross-examine a stock or portfolio decision with live market data, then a chair agent writes the verdict. | |
+| [**INSYDR**](https://github.com/hpark236/NEAR-hackathon-project) | NEAR Hackathon 2026 entry: a NEP-141 token on NEAR that rewards real participants instead of wallet farms and insiders. | [hpark236.github.io/NEAR-hackathon-project](https://hpark236.github.io/NEAR-hackathon-project/) |
 | [**portfolio-stress**](https://github.com/hpark236/portfolio-stress) | Portfolio backtests and stress tests across historical shocks and bull and bear markets. | [portfolio-stress.vercel.app](https://portfolio-stress.vercel.app) |
 
-Python · TypeScript · React · LLM agents and tool calling · Claude Code skills and MCP · Cardano · Chainlink CRE · SQL
+Python · TypeScript · React · LLM agents and tool calling · Claude Code skills and MCP · Cardano · NEAR · Chainlink CRE · SQL
